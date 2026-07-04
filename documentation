@@ -1,0 +1,17 @@
+
+## 💡 Key DOM Concepts Used
+- `document.getElementById()` - Select elements by ID
+- `addEventListener()` - Attach click/keyboard events
+- `createElement()` - Create new HTML elements
+- `classList` - Add/remove CSS classes
+- `innerHTML` - Update element content
+- `localStorage` - Save data in browser
+
+## 📸 Screenshots
+[Add 2-3 screenshots of your app here]
+
+## 👨‍💻 Author
+Created by: YOUR_NAME
+
+## 📝 License
+Open source - Feel free to use and modify!
